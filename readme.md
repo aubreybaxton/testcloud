@@ -1,0 +1,6 @@
+DB_HOST=<your host ip>
+DB_PORT= 
+DB_USER=
+DB_PASSWORD=
+DB_NAME=
+PORT=3000
