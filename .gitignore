@@ -1,0 +1,38 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+my.cnf
+
+# MySQL data and backups (never commit these)
+*.sql
+*.sql.gz
+*.dump
+*.bak
+/data/
+mysql-data/
+
+# Logs and runtime files
+*.log
+*.pid
+*.sock
+
+# Terraform / AWS (if used)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+crash.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+node_modules/
